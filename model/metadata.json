@@ -1,0 +1,265 @@
+{
+  "best_model": "SVM (RBF)",
+  "feature_names": [
+    "mean radius",
+    "mean texture",
+    "mean perimeter",
+    "mean area",
+    "mean smoothness",
+    "mean compactness",
+    "mean concavity",
+    "mean concave points",
+    "mean symmetry",
+    "mean fractal dimension",
+    "radius error",
+    "texture error",
+    "perimeter error",
+    "area error",
+    "smoothness error",
+    "compactness error",
+    "concavity error",
+    "concave points error",
+    "symmetry error",
+    "fractal dimension error",
+    "worst radius",
+    "worst texture",
+    "worst perimeter",
+    "worst area",
+    "worst smoothness",
+    "worst compactness",
+    "worst concavity",
+    "worst concave points",
+    "worst symmetry",
+    "worst fractal dimension"
+  ],
+  "feature_stats": {
+    "mean radius": {
+      "min": 6.981,
+      "max": 28.11,
+      "mean": 14.127291739894552,
+      "std": 3.5240488262120775
+    },
+    "mean texture": {
+      "min": 9.71,
+      "max": 39.28,
+      "mean": 19.289648506151142,
+      "std": 4.301035768166949
+    },
+    "mean perimeter": {
+      "min": 43.79,
+      "max": 188.5,
+      "mean": 91.96903339191564,
+      "std": 24.298981038754906
+    },
+    "mean area": {
+      "min": 143.5,
+      "max": 2501.0,
+      "mean": 654.8891036906855,
+      "std": 351.914129181653
+    },
+    "mean smoothness": {
+      "min": 0.05263,
+      "max": 0.1634,
+      "mean": 0.0963602811950791,
+      "std": 0.01406412813767362
+    },
+    "mean compactness": {
+      "min": 0.01938,
+      "max": 0.3454,
+      "mean": 0.10434098418277679,
+      "std": 0.052812757932512194
+    },
+    "mean concavity": {
+      "min": 0.0,
+      "max": 0.4268,
+      "mean": 0.0887993158172232,
+      "std": 0.07971980870789348
+    },
+    "mean concave points": {
+      "min": 0.0,
+      "max": 0.2012,
+      "mean": 0.04891914586994728,
+      "std": 0.038802844859153605
+    },
+    "mean symmetry": {
+      "min": 0.106,
+      "max": 0.304,
+      "mean": 0.18116186291739894,
+      "std": 0.027414281336035715
+    },
+    "mean fractal dimension": {
+      "min": 0.04996,
+      "max": 0.09744,
+      "mean": 0.06279760984182776,
+      "std": 0.007060362795084459
+    },
+    "radius error": {
+      "min": 0.1115,
+      "max": 2.873,
+      "mean": 0.40517205623901575,
+      "std": 0.2773127329861039
+    },
+    "texture error": {
+      "min": 0.3602,
+      "max": 4.885,
+      "mean": 1.2168534270650264,
+      "std": 0.5516483926172023
+    },
+    "perimeter error": {
+      "min": 0.757,
+      "max": 21.98,
+      "mean": 2.8660592267135327,
+      "std": 2.0218545540421076
+    },
+    "area error": {
+      "min": 6.802,
+      "max": 542.2,
+      "mean": 40.337079086116,
+      "std": 45.49100551613181
+    },
+    "smoothness error": {
+      "min": 0.001713,
+      "max": 0.03113,
+      "mean": 0.007040978910369069,
+      "std": 0.0030025179438390656
+    },
+    "compactness error": {
+      "min": 0.002252,
+      "max": 0.1354,
+      "mean": 0.025478138840070295,
+      "std": 0.017908179325677388
+    },
+    "concavity error": {
+      "min": 0.0,
+      "max": 0.396,
+      "mean": 0.03189371634446397,
+      "std": 0.03018606032298841
+    },
+    "concave points error": {
+      "min": 0.0,
+      "max": 0.05279,
+      "mean": 0.011796137082601054,
+      "std": 0.006170285174046869
+    },
+    "symmetry error": {
+      "min": 0.007882,
+      "max": 0.07895,
+      "mean": 0.02054229876977153,
+      "std": 0.008266371528798399
+    },
+    "fractal dimension error": {
+      "min": 0.0008948,
+      "max": 0.02984,
+      "mean": 0.0037949038664323374,
+      "std": 0.002646070967089195
+    },
+    "worst radius": {
+      "min": 7.93,
+      "max": 36.04,
+      "mean": 16.269189806678387,
+      "std": 4.833241580469323
+    },
+    "worst texture": {
+      "min": 12.02,
+      "max": 49.54,
+      "mean": 25.677223198594024,
+      "std": 6.146257623038319
+    },
+    "worst perimeter": {
+      "min": 50.41,
+      "max": 251.2,
+      "mean": 107.26121265377857,
+      "std": 33.602542269036356
+    },
+    "worst area": {
+      "min": 185.2,
+      "max": 4254.0,
+      "mean": 880.5831282952548,
+      "std": 569.356992669949
+    },
+    "worst smoothness": {
+      "min": 0.07117,
+      "max": 0.2226,
+      "mean": 0.13236859402460457,
+      "std": 0.022832429404835465
+    },
+    "worst compactness": {
+      "min": 0.02729,
+      "max": 1.058,
+      "mean": 0.25426504393673116,
+      "std": 0.157336488913742
+    },
+    "worst concavity": {
+      "min": 0.0,
+      "max": 1.252,
+      "mean": 0.27218848330404216,
+      "std": 0.2086242806081323
+    },
+    "worst concave points": {
+      "min": 0.0,
+      "max": 0.291,
+      "mean": 0.11460622319859401,
+      "std": 0.06573234119594207
+    },
+    "worst symmetry": {
+      "min": 0.1565,
+      "max": 0.6638,
+      "mean": 0.2900755711775044,
+      "std": 0.061867467537518685
+    },
+    "worst fractal dimension": {
+      "min": 0.05504,
+      "max": 0.2075,
+      "mean": 0.0839458172231986,
+      "std": 0.018061267348893986
+    }
+  },
+  "target_names": [
+    "malignant",
+    "benign"
+  ],
+  "model_results": {
+    "Logistic Regression": {
+      "accuracy": 0.9825,
+      "precision": 0.9861,
+      "recall": 0.9861,
+      "f1": 0.9861,
+      "roc_auc": 0.9954,
+      "cv_mean": 0.9807,
+      "cv_std": 0.0065
+    },
+    "Random Forest": {
+      "accuracy": 0.9561,
+      "precision": 0.9589,
+      "recall": 0.9722,
+      "f1": 0.9655,
+      "roc_auc": 0.9937,
+      "cv_mean": 0.9578,
+      "cv_std": 0.0203
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.9561,
+      "precision": 0.9467,
+      "recall": 0.9861,
+      "f1": 0.966,
+      "roc_auc": 0.9888,
+      "cv_mean": 0.9631,
+      "cv_std": 0.0244
+    },
+    "SVM (RBF)": {
+      "accuracy": 0.9737,
+      "precision": 0.9859,
+      "recall": 0.9722,
+      "f1": 0.979,
+      "roc_auc": 0.9957,
+      "cv_mean": 0.9772,
+      "cv_std": 0.0089
+    }
+  },
+  "dataset_info": {
+    "n_samples": 569,
+    "n_features": 30,
+    "n_benign": 357,
+    "n_malignant": 212
+  }
+}
